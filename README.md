@@ -20,11 +20,11 @@
 
 | 프로젝트 | 도메인 | 핵심 성과 및 기여 | 기술 스택 |
 | :--- | :---: | :--- | :--- |
-| **양팔 로봇 자율주행 AMR** | Physical AI | 2D LiDAR SLAM, Nav2 Costmap 튜닝, 다단 적재 하드웨어 개조 | `ROS 2` `Nav2` `SLAM` `Python` |
-| **Movie Recommendation** | RecSys | **🏆 최종 Private 1위** / BPR Loss 최적화, Session-Parallel Loader 구현 | `PyTorch` `RecBole` `GRU4Rec` |
-| **Why Song Serious?** | Data Viz / Web | 20,000곡 2D 임베딩 LOD 렌더링 최적화, 프론트엔드 전체 개발 | `React` `ECharts` `Zustand` |
-| **Book Rating Prediction** | Multimodal ML | **Validation Loss 40.9%↓** (2.2→1.30) / 콜드스타트 타겟 통계 피처링 | `LightGBM` `W&B` `Stacking` |
-| **AI 주식 포트폴리오 웹** | LLM / Fullstack | GPT 기반 포트폴리오 제안 및 백테스팅·시뮬레이션 대시보드 구축 | `Vue.js` `Django` `OpenAI API` |
+| [**양팔 로봇 자율주행 AMR**](https://github.com/perpet99/dapier_project) | Physical AI | 2D LiDAR SLAM, Nav2 Costmap 튜닝, 다단 적재 하드웨어 개조 | `ROS 2` `Nav2` `SLAM` `Python` |
+| [**Movie Recommendation**](https://github.com/boostcampaitech8/pro-recsys-movierecommendation-recsys-03) | RecSys | **🏆 최종 Private 1위** / BPR Loss 최적화, Session-Parallel Loader 구현 | `PyTorch` `RecBole` `GRU4Rec` |
+| [**Why Song Serious?**](https://github.com/boostcampaitech8/pro-recsys-finalproject-recsys-03) | Data Viz / Web | 20,000곡 2D 임베딩 LOD 렌더링 최적화, 프론트엔드 전체 개발 | `React` `ECharts` `Zustand` |
+| [**Book Rating Prediction**](https://github.com/boostcampaitech8/pro-recsys-bookratingprediction-recsys-03) | Multimodal ML | **Validation Loss 40.9%↓** (2.2→1.30) / 콜드스타트 타겟 통계 피처링 | `LightGBM` `W&B` `Stacking` |
+| [**AI 주식 포트폴리오 웹**](https://github.com/wndus0212/2024_2_CapstoneDesign) | LLM / Fullstack | GPT 기반 포트폴리오 제안 및 백테스팅·시뮬레이션 대시보드 구축 | `Vue.js` `Django` `OpenAI API` |
 
 ---
 
